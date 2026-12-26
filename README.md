@@ -1,13 +1,20 @@
-# First determination of z(11,23;3,3)=123
+# Independent confirmation of z(11,23;3,3)=123
 
 Author: Hong Xiang — ORCID 0009-0003-6242-1169 — xianghongblog@gmail.com
 
 Release date: 2026-12-26
 
-This repository contains the release package `z1123_123_first_determination_20261226.tar.gz` for the first determination of the Zarankiewicz number z(11,23;3,3)=123.
+Correction date: 2026-12-26
+
+## Correction and prior work
+
+This work is an independent confirmation, not the first determination. The value z(11,23;3,3)=123 was first proved by dfield in July 2026 in the repository [dfield/finite-zarankiewicz-closures](https://github.com/dfield/finite-zarankiewicz-closures) (see commit a48f6e9, "feat: certify Z(10,23) and Z(11,23) exactly", 2026-07-15, and `docs/PROOF_Z11_23.md` therein). Priority for this result belongs to dfield. Any earlier wording in this release describing the present work as the "first determination" is withdrawn and corrected accordingly.
+
+This repository contains the release package `z1123_123_first_determination_20261226.tar.gz` for the independent confirmation of the Zarankiewicz number z(11,23;3,3)=123. The package file name is retained unchanged from the original release to preserve file identity; its wording does not assert priority.
 
 ## Links
 
+- Prior work: https://github.com/dfield/finite-zarankiewicz-closures
 - Zenodo: https://zenodo.org/records/25656608 — DOI 10.5281/zenodo.25656608
 - Hexagon: hexagon:2612.08378 (submitted for moderation, 2026-12-26)
 
